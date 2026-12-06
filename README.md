@@ -1,4 +1,4 @@
-# IMDb SimpleRNN Sentiment Analysis Project
+# IMDB SimpleRNN Sentiment Analysis Project
 
 A Streamlit app that classifies IMDb movie reviews as positive or negative using a SimpleRNN model.
 
